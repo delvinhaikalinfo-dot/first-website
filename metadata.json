@@ -1,0 +1,6 @@
+{
+  "name": "PKBM Hidayatunissa Al-Anwariyah",
+  "description": "Informasi resmi dan pendaftaran SPMB 2027–2028 PKBM Hidayatunissa Al-Anwariyah di Kec. Pamijahan, Kab. Bogor. Tersedia program kesetaraan Paket A, Paket B, dan Paket C.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
