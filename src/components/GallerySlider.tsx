@@ -26,10 +26,7 @@ const FILTER_OPTIONS: { key: GalleryCategory; label: string; count: number }[] =
 export function GallerySlider({ onOpenPhoto, isLightboxOpen }: GallerySliderProps) {
   const [filter, setFilter] = useState<GalleryCategory>('all');
   const [slideIndex, setSlideIndex] = useState(0);
-  const [isPlaying, setIsPlaying] = useState(() => {
-    if (typeof window === 'undefined' || !window.matchMedia) return true;
-    return !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  });
+  const [isPlaying, setIsPlaying] = useState(false);
   const [isPausedByInteraction, setIsPausedByInteraction] = useState(false);
 
   const touchStartXRef = useRef(0);

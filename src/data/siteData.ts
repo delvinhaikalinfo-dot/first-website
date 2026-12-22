@@ -52,13 +52,13 @@ export function getProgramWhatsAppUrl(programTitle: string): string {
 
 export const LOGO_IMAGE: PhotoItem = {
   id: 'logo',
-  src: '/images/logo.png',
+  src: '/images/logo.jpg',
   alt: 'Logo PKBM Hidayatunissa Al-Anwariyah',
 };
 
 export const HERO_BUILDING_IMAGE: PhotoItem = {
   id: 'hero-building',
-  src: '/images/hero-building.jpg',
+  src: '/images/hero-building.png',
   alt: 'Gedung sekolah PKBM Hidayatunissa Al-Anwariyah bercat biru dan kuning dengan spanduk resmi sekolah',
 };
 
