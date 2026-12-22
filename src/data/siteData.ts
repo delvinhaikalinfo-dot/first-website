@@ -52,25 +52,25 @@ export function getProgramWhatsAppUrl(programTitle: string): string {
 
 export const LOGO_IMAGE: PhotoItem = {
   id: 'logo',
-  src: 'https://lh3.googleusercontent.com/aida/ALJJyrAdmNqD80VmJRxGjGFt_TCN_1z50OF0n3ltjfeuwXU94SMXNx5HJtzjxyd_4ZO5w2-Zge5ZG60VszqOoR1Pyqu1E5rCsxw_J2TsAXuz3OaH2NPAPNfXRiYV3lfesuJ5bH8mVo1aQaOE7CakBeESuqGPtshYIltAwuPzh4K3kzapxwFyDFmBiR2dk9YGkMGZNAugebbLV73zv48JiXM2JUQgSa8X1Ms6cSaybK209VHStomod0yIgF-MosmN',
+  src: '/images/logo.png',
   alt: 'Logo PKBM Hidayatunissa Al-Anwariyah',
 };
 
 export const HERO_BUILDING_IMAGE: PhotoItem = {
   id: 'hero-building',
-  src: 'https://lh3.googleusercontent.com/aida/ALJJyrCcG67_jp8iQ36SJk0G9ZFNibaMiTPG8h1M_xbEA6GQmvgrnmO98YrPt-g6sQ2ac9PZO_91pWsF-A0FMFjNChT7nkeKkzLtZbm_0TJ3xgzA70vjbePNb1mDd0UuZJozTK-_GQlX9dJBSsenDvF6qfSG0w9ayDVMWXo486Qhu4I0BtginmcwE3xjwVYui4b3QrL8JcbuKk4x-r-lcY1gBlbru7ks69P2tFuSGqM7wa6JKUsYF3WFgJvcOjS8',
+  src: '/images/hero-building.jpg',
   alt: 'Gedung sekolah PKBM Hidayatunissa Al-Anwariyah bercat biru dan kuning dengan spanduk resmi sekolah',
 };
 
 export const GROUP_PHOTO: PhotoItem = {
   id: 'group-photo',
-  src: 'https://lh3.googleusercontent.com/aida/ALJJyrC2kFVYlqoHHPrYVB6D_oJNriBE8F9NkWNlxPlhthmd89VPxJ5SR8seWaMp3njDGmPGJoRb3m1yGCgzT829af-oFGzJJrbwUiry1s4Iwk6eqFyD3pTyyhMW596uHrey6EBXH3zNSIAGNyrEwPp2weZem6HVtO5KXEAsM-T97j5hf3aI936pnZnsyHrxzKuoFOGL_uTCv9wxnZ8tGbz-QkPz8LqG6pVIVs-91dr8Mt3M96c5W1f503X1-82D',
+  src: '/images/group-photo.jpg',
   alt: 'Siswa dan tutor PKBM Hidayatunissa Al-Anwariyah bersama memegang spanduk resmi sekolah',
 };
 
 export const ABOUT_PHOTO: PhotoItem = {
   id: 'about-photo',
-  src: 'https://lh3.googleusercontent.com/aida/ALJJyrCl3kNKUoxjULamivusGp_SSmgf-n-gOG-RuqVh0LRSfdoOOJBEAhzmQoM9u3QcRZzwOBAgIWvGqhikkaoKMx2cUqrbFJRJ4fN-Xr05Q1xKmMaz7TCstwgc8IuQm70Wv_1Rwgjlwd172ca41JaIRU9XuOPg5OqvKmujTmh3Mmo_6QXdZZIE0qFWRC5ABDPrxHHmMnNhL7N63N_GrYkt-M602Mm4wLgrpGKp9AFWyPAJNQVQSFIu4Fk_jmNZ',
+  src: '/images/about-photo.jpg',
   alt: 'Kebersamaan tutor dan warga belajar di ruang belajar PKBM Hidayatunissa Al-Anwariyah, Pamijahan, Bogor',
 };
 
@@ -126,103 +126,103 @@ export const GALLERY_PHOTOS: PhotoItem[] = [
   {
     id: 'kelas-1',
     category: 'kelas',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrCUqOOP0TWspvg6KaVU1G7_yPI3_4khuYxZMBYvGiyDlGeGXN5m-UYdHyuht0hRxGdTkk5AmJZOIpFRR9TQfjw09pod1jfUW973jk6pKzfIu_9lfIv74dbcIDYAk-rte8nobGUsv3Pj0kRDYEAAH3-0w7t9OennAQgz3_E6RRfsctSk7FQepKHJHsx81nxU9ATdKx0YmYAvF1CQ4y3tja1t7vk7Mq5Whq2iHOQzEj2DTFB3DKxlqzqAcvQ',
+    src: '/images/kelas-1.jpg',
     alt: 'Siswa mengikuti kegiatan belajar di meja lipat ruang kelas PKBM Hidayatunissa Al-Anwariyah',
   },
   {
     id: 'kelas-2',
     category: 'kelas',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrAsR6z3OTVGH1ZwhK-lGTbZVUAhtaqfz-ag2NYydoxbS7MAjN1NHkZCg-eFxZenfncxUt2k92G8eqq1wKPCljLTi5Zm32ig9-iB6wVl2_XZAcu1VHWnbzs-jHHvBv0aapar9ryuZKfiS6JYOOg68TElnM9ZP11fqW14wQ8dkBeoqOZunWKfnO2VYJ1i48cdyn6ZnQJMHirDwyIpmpQg0kOi25Ww-5eqUgGSs6GVHiSJXLFZbzgHUmOKJnHA',
+    src: '/images/kelas-2.jpg',
     alt: 'Siswa dan tutor tersenyum bersama di dalam ruang kelas PKBM Hidayatunissa Al-Anwariyah',
   },
   {
     id: 'kelas-3',
     category: 'kelas',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrCZunwMtpWUqcdrMsfAN8fb9aSv8YbumeA1U9YYpV6MW4H8Yvr_Z8bUKYRulHbGvYCQmv3ykRthTwn8RzZvLkrtyigSOVTGBHyBMjCwcofXtfovwOtBgEHpgybdagHrNg-ddaXQZpYMZZ4bnRNf0qboYVGHqDEyT1v4OqA5cBtstqNbnQYh_Y-igs81YTaQlzfqw2aPt8O6njEnGcTNzJsLq_HUwZAKETJkqR708rCS_fYCl-tkKGl8Kwqg',
+    src: '/images/kelas-3.jpg',
     alt: 'Suasana ruang kelas yang terang saat siswa belajar bersama di meja lipat',
   },
   {
     id: 'kelas-4',
     category: 'kelas',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrDQ0Z9NYG0zqc1jmGlhfI9l-_As05h0KmT7--CI_bHXodjFOxyNrIj7JPPs6fZl21QMuFSze-8KZ9DbvzmINezwPnflUgGM6oMBmHrJZk7o5p0EuUbATlzw_OAweh7P9BC1w58efosNKXyaTvTcCMFgpMVO-56eYDpghLYT5FAKQMcFEIuKaTEt3vQI97RmW_-5v5-ONNeDD2kGbfs79671uQNKJSyUokJgatfLNd3ap9Bq5r31gGpQjQ2X',
+    src: '/images/kelas-4.jpg',
     alt: 'Siswi fokus mengerjakan tugas belajar di ruang kelas PKBM Hidayatunissa Al-Anwariyah',
   },
   {
     id: 'kelas-5',
     category: 'kelas',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrD9agCzBO-ANQI8cDhum13UCWuWJlwLhwCH4PLxxYlgL8oetd4UTroMlyQeGQykj3Fb9t9pOp6jj2GkrqtNhfuFf28oOzAs_rfYo9iVulLgj6RLRSfhg3R9kwDEmtdmbWevR3WaMEq1r0K4hN2M8DdgpgtFTD6dOPA_oAZ2umTwmzAi27RVKO6BK_F3ezZB8K2n7PpwHbtGZsRKRUscFQtT52t1EEa6Rs_E_cqOl74QZnWtgSa3bjxvoKUZ',
-    alt: 'Tutor memimpin diskusi materi pelajaran di depan kelas bersama siswa',
+    src: '/images/kelas-5.jpg',
+    alt: 'Tutor dan siswa sedang mempersiapkan pembelaran di ruang kelas PKBM Hidayatunissa Al-Anwariyah',
   },
   {
     id: 'kelas-6',
     category: 'kelas',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrCPIATSh-RcoyfnTaIzvh_AWw7FixaFrQpHH068fKtXiiKVMvLpeQ6zT7Lk-PokwPmbPJ-YyFDRJpTeV3mh-VwLbIay45uwD_gRMpehtwwIdBgEGu4g2yTIY5aQm8rP2dCNrM5h8AD9RLjpyXGjIyVwNDndpN3W5GC8AE9UxTdm0F4HY_JQ3eY40LhGWDw51M3CKD8TFQPt-1FlEod7LvsI2k_Rg21mn7ptbsiGLpxXcuwo6T0iqROy6SRw',
+    src: '/images/kelas-6.jpg',
     alt: 'Siswa mengerjakan lembar tugas dengan pendampingan tutor di kelas',
   },
   {
     id: 'kelas-7',
     category: 'kelas',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrDDDoy_I4fmSJ1YoBzieP669E8XZLKDzc_Yb_Hm__K3oOWxE99mjcDULAuy2-xGJQt9OCyLXudyZ-LQ_Jp-z3UnJiwnj-iIobmdHaXrkjbihKY1X1Uzalc6aAY0fgGPyxFAwVecyYTSQE2585Vsw36FXZqJeCB1ifMUth5w5sbF_Ol7kTc9jOtDfJTJkdPsYd6q2XEFXwWr4DHbLi5bOmO-rPqgwBGdUFXVL-U8eO04px-BWt-NTL-EfwZF',
+    src: '/images/kelas-7.jpg',
     alt: 'Sesi pembelajaran tatap muka bersama tutor di PKBM Hidayatunissa Al-Anwariyah',
   },
   {
     id: 'kelas-8',
     category: 'kelas',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrBWfy10I7M6SsukEa-DqND50FQHIjDpKGEvm-9HMP3qA3agDXCod8_aXZ5x6TAMhDoKatoh_HLdlAM_hD5YDhHgblvBprCBCwUPShqCKCJPmdgJTO0gxMHQRRZJcMMJusv3OBOikaiK3l62bYLS8CezvYrBdSNa998d9LSlR8x0LN8jQk1Sard2ChUbNNP-FkcDXwJ7i1dk8LAsb91cITSNYjSHOICgB8Fn7miKaapRBpvzGsN_uhtLchY',
+    src: '/images/kelas-8.jpg',
     alt: 'Tutor membimbing siswa mengerjakan latihan soal di ruang kelas',
   },
   {
     id: 'kegiatan-1',
     category: 'kegiatan',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrCy8jH287jzqh658jKdiGrLJ4s94qfklTCGtB4trmx9HHDK-AwW2Et8YuFFX-kcBZuqswKCs53toDomB3HzPBXrRAnm9gk1nhNi2P87k0-d8CF927_Q6uPIx2JZ-SHrxgU-m-J12j1cIzdy8BT2nmbEqQvXi8xF_LnhacTbLivGR59f_TtU-TqGRm1hcGZGM6aj675ITbdaa-EtTvLUxElu09MEFXIlEBqnDnN7Rmf7JNpN_cRHqJM5eQk',
+    src: '/images/kegiatan-1.jpg',
     alt: 'Foto bersama siswa dan tutor PKBM Hidayatunissa Al-Anwariyah di ruang kegiatan',
   },
   {
     id: 'kegiatan-2',
     category: 'kegiatan',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrC1H7mojHGMpXFhAJHzBTTyNsjO1K8EiiVBQFkNo-8q5fZfJRCHz_7WHNX0gfFQc_myci-DlAcY3zKB2-9MiKTjiIMIZY30dCqvvLfJ4msJZZu5ggp5ZPEBU7CeT7-QCDToMLCNGqvlR4L0HgDaCuVxzEVaOohGInuDncfv47jHpVFyWhLe0OMtrygMn3bys-ky4KqQYNh6glo49bAeHSt6UWidhQ9TbKqBqeyYOmD2SFfuEGe0j7sVx0zh',
+    src: '/images/kegiatan-2.jpg',
     alt: 'Kebersamaan siswa dan tutor setelah sesi kegiatan sekolah',
   },
   {
     id: 'kegiatan-3',
     category: 'kegiatan',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrBiEUpWqcCCgzM5Df01LDr-FaM_QZ1awUxmeDs9hverd-WqCWp9XkyqkQWGwS66I1D_WS_mQoteI1aqWpuwG2E6m8aZti4U5VjLwtg6N8KZSJc9Zv-rdrGA1V6Zh05zJZH_XTlvKkMwwOrfjslAJgryPzwGYhDFaqxitbhsBWx2XRiQzSFAtt27zUINbC3_EuEBCELCvG1qcG2h0PsYKrvVpNaNF0STnQcD7hkjA41p8-vOC9vXVuGtkNk',
+    src: '/images/kegiatan-3.jpg',
     alt: 'Sesi pembukaan kegiatan bersama tutor dan siswa di ruang aula',
   },
   {
     id: 'kegiatan-4',
     category: 'kegiatan',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrAyQep4gyAAt44vm0zN6BR09Cxbpp_3YFB3zW4FkuArL8c_t3i0kOZvoPOge0Pksey0RzcQpIr-UXBipBdQNMruX5nYteUuLFYHUR3ojvBHALC4Nmotu78XFXRdkZRR8IzKbhXUf7beBy8JSvR2NFixbCnU_siP5dRD_1C6loRr8xvmrblb3RniaRhPS77UoR_Mn9A61pK0gMcsJJrNC1q-g5ouPRRoIBaQZ0PRXlIlw3VTkzIx2QokREmf',
-    alt: 'Tutor menyampaikan materi dan arahan kepada siswa di ruang kegiatan',
+    src: '/images/kegiatan-4.jpg',
+    alt: 'Siswa dan tutor PKBM Hidayatunissa Al-Anwariyah mengikuti kegiatan foto bersama ',
   },
   {
     id: 'kegiatan-5',
     category: 'kegiatan',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrAGlHQ8_IOLz5Vf8H1f_Pz0pGpaIBZ179o_zABltBFu9ygEIAsP4axoHP9i7cwtIpvDP17rQHH2oTMt2-0AazRVkChr33dPO_01maEjHB-k9YifME28YCG67CfB4FbDea8fdlKRcw7wapUmpmBen2gnHkVSz8Nvm4bQTu7tn-weSWgncl_OL5u3vHdD9frNViPnR-4zU_gvWuD_8zTLE3kc3-F20pZNdh_HDAhnaM8Sdzsx28kI3NKMdT7J',
+    src: '/images/kegiatan-5.jpg',
     alt: 'Siswi memimpin doa pembuka kegiatan bersama tutor dan peserta',
   },
   {
     id: 'kegiatan-6',
     category: 'kegiatan',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrAe8OJLnA-OlRHJURjFYaoIB_FgjPPYRTGw_DL4XPDE7BHL6AuRkQhFBLw5FS7Nf58B6JNsKrQEUKGZ6C8DB-FzEmIFAq5kD9gPyfMw7EjzFPqQz1tB11zilb2zAxc4RFw_cF_uyjT0eDj-i4Al_Dcj3meq-RokrueSNm7HBraYe00OU38tneoLLIN_ysfRPwvzj-KZ-Gw_5qpGE0S34sR9wooRS0IxO1tH_WPy1WWBK4LdzF0C_QOROwZ9',
+    src: '/images/kegiatan-6.jpg',
     alt: 'Foto bersama para tutor pada Kegiatan Peningkatan Kompetensi Tutor PKBM Tahun 2026',
   },
   {
     id: 'kegiatan-7',
     category: 'kegiatan',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrBTb88rRgtEjvS4c5DTIH8IjxFXM4SVf10tSp8wa-lcK5WbI9wDtYXVbDZWCZo4iWbJvMLYb-djx17FGfN1Frh7HIwfc8xkw1hKCONksTBB5DO3Cs9uD4WVUA7ywzW0NDnhDhyQ_cnEK1hOZlLTkU3w2s_XkUgrbkSvE273LgG4dVT_hGJRbVLkubXNsAz6njCr-zDE84P8HJYwKoHxVJXS7zomAAl1tIwUsde3MhQmxHBovcLhEzjgizM',
+    src: '/images/kegiatan-7.jpg',
     alt: 'Para tutor melambaikan tangan bersama saat kegiatan peningkatan kompetensi tutor 2026',
   },
   {
     id: 'kegiatan-8',
     category: 'kegiatan',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrAFT5peFhwiPllAOxiU2E7qhHB5zPvksGj3IbOX8yrNoi1d_a4V-Oudxh4m4VCMIVyi-HX_8IkILYkdgL-qDZdMH0o0GaFuP-wMAfarwxvdQq6Ek5XwsBG14Up1quzlc4be8-KJCWbuPHdri2UU6_HH_y5IPn0h3VG8IxsVN4JhTcbCBI_rcGHw5UmLZsyiao3Zri2mp69w4JEkZEn6OyAS56hSQaPqk0Eolbkm84ULl1SnR_4fR-hR2Lti',
+    src: '/images/kegiatan-8.jpg',
     alt: 'Kebersamaan tim tutor PKBM Hidayatunissa Al-Anwariyah pada kegiatan kompetensi 2026',
   },
   {
     id: 'kegiatan-9',
     category: 'kegiatan',
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrDFhL2nY-qMS04TMCWcntzD9XbcROFGsb0TEG1JG2kgg2b3uiiYdQcokR7wLW9T4eTVzwJXhRWpyVHxQk48DoAKRtw_fEojnUsxwjp-dWv9QkhwHbW7-Xqx7ocxLiBQ4n4BzIUBiIPbl2aygZDNPpDH3SN_zHRyMVm6iUVnIgU65dz9qCulsX9F-dSgcqg_2HJ9CVh3yo2No6F583lyYRpo6rmhHqUMipHRNymU86NXdLbnYMyU2kMnrpo',
+    src: '/images/kegiatan-9.jpg',
     alt: 'Semangat para tutor pada Kegiatan Peningkatan Kompetensi Tutor PKBM Tahun 2026',
   },
 ];
